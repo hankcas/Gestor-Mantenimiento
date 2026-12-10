@@ -1,0 +1,21 @@
+.campo {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  min-width: 0;
+}
+
+.campo label {
+  font-weight: 500;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+}
+
+.error {
+  font-size: 0.92rem;
+  color: var(--alerta);
+}

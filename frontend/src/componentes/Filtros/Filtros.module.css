@@ -1,0 +1,26 @@
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filtros input {
+  flex: 1 1 260px;
+  min-width: 0;
+}
+
+.filtros select {
+  flex: 0 1 auto;
+  min-width: 0;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .filtros input {
+    flex-basis: 100%;
+  }
+
+  .filtros select {
+    flex: 1 1 140px;
+  }
+}

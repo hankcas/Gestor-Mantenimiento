@@ -1,0 +1,71 @@
+.numero {
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--suave);
+}
+
+.titulo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+
+.columnas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  align-items: start;
+  gap: 20px;
+}
+
+.principal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.texto {
+  max-width: 65ch;
+  margin-top: 6px;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.datos {
+  display: grid;
+  gap: 12px;
+}
+
+.datos dt {
+  font-size: 0.92rem;
+  color: var(--suave);
+}
+
+.datos dd {
+  font-weight: 500;
+}
+
+.datos dd span {
+  font-weight: 400;
+}
+
+.avance {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+}
+
+.avance > div {
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  .columnas {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .avance > button {
+    width: 100%;
+  }
+}

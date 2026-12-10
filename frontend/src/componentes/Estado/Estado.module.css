@@ -1,0 +1,36 @@
+.estado {
+  flex: none;
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pendiente {
+  color: var(--neutro);
+  background: var(--neutro-fondo);
+}
+
+.en_proceso {
+  color: var(--curso);
+  background: var(--curso-fondo);
+}
+
+.cerrada,
+.operativa {
+  color: var(--bien);
+  background: var(--bien-fondo);
+}
+
+.en_mantenimiento {
+  color: var(--atencion);
+  background: var(--atencion-fondo);
+}
+
+.atrasada,
+.detenida {
+  color: var(--alerta);
+  background: var(--alerta-fondo);
+}

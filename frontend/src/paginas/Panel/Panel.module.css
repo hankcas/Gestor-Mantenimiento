@@ -1,0 +1,102 @@
+.cifras {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+  gap: 1px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--borde);
+}
+
+.cifras a {
+  display: block;
+  height: 100%;
+  padding: 16px 20px;
+  background: var(--superficie);
+  color: inherit;
+  text-decoration: none;
+}
+
+.cifras a:hover {
+  background: var(--fondo);
+}
+
+.cifras a:focus-visible {
+  outline-offset: -3px;
+}
+
+.cifras strong {
+  display: block;
+  font-size: 2.2rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.cifras span {
+  color: var(--suave);
+}
+
+.cifras .alerta strong {
+  color: var(--alerta);
+}
+
+.seccion {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.barras a {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr) 24px;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 8px;
+  margin: 0 -8px;
+  border-radius: 4px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.barras a:hover {
+  background: var(--fondo);
+}
+
+.riel {
+  display: block;
+}
+
+.barra {
+  display: block;
+  height: 14px;
+  border-radius: 0 4px 4px 0;
+  background: light-dark(#4a6274, #93aabb);
+}
+
+.cantidad {
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .cifras {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .cifras a {
+    padding: 12px 16px;
+  }
+
+  .barras a {
+    grid-template-columns: minmax(0, 1fr) 24px;
+    gap: 2px 12px;
+  }
+
+  .nombre {
+    grid-column: 1 / -1;
+  }
+}

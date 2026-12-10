@@ -1,0 +1,14 @@
+.paginacion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.paginacion span {
+  color: var(--suave);
+}
+
+.paginacion strong {
+  color: var(--texto);
+}

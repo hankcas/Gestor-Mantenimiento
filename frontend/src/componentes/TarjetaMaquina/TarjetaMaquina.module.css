@@ -1,0 +1,53 @@
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--superficie);
+}
+
+.arriba {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.codigo {
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--suave);
+}
+
+.datos {
+  display: grid;
+  gap: 4px;
+}
+
+.datos div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.datos dt {
+  color: var(--suave);
+}
+
+.datos dd {
+  font-weight: 600;
+}
+
+.enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: auto;
+}
+
+.enlaces a {
+  padding: 4px 0;
+}

@@ -1,0 +1,182 @@
+:root {
+  color-scheme: light dark;
+
+  --fondo: light-dark(#f1f3f4, #14181b);
+  --superficie: light-dark(#ffffff, #1d2328);
+  --borde: light-dark(#d6dbdf, #343d45);
+  --borde-control: light-dark(#87929b, #6b7782);
+  --texto: light-dark(#1b2126, #eef1f3);
+  --suave: light-dark(#56616b, #a6b0b9);
+  --enlace: light-dark(#1c5688, #8fc1ee);
+
+  /* Grafito y amarillo de seguridad: igual en claro y oscuro */
+  --grafito: #1d2328;
+  --amarillo: #f5b800;
+  --amarillo-fuerte: #dda600;
+  --sobre-amarillo: #1b2126;
+
+  --neutro: light-dark(#465059, #c5ccd2);
+  --neutro-fondo: light-dark(#e6eaed, #2f383f);
+  --curso: light-dark(#1c5688, #9ccaf3);
+  --curso-fondo: light-dark(#e1edf8, #18324b);
+  --bien: light-dark(#1d653b, #90d8aa);
+  --bien-fondo: light-dark(#e0f2e6, #173622);
+  --atencion: light-dark(#8a4600, #f5bb72);
+  --atencion-fondo: light-dark(#fcebd5, #3d2a12);
+  --alerta: light-dark(#a11f1f, #ffa29a);
+  --alerta-fondo: light-dark(#fae5e3, #421f1d);
+
+  --radio: 6px;
+
+  font-family: Barlow, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 2.1rem;
+}
+
+h2 {
+  font-size: 1.15rem;
+}
+
+p,
+dl,
+dd,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: var(--enlace);
+  text-underline-offset: 3px;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--borde-control);
+  border-radius: var(--radio);
+  background: var(--superficie);
+}
+
+textarea {
+  display: block;
+  resize: vertical;
+}
+
+[aria-invalid="true"] {
+  border-color: var(--alerta);
+}
+
+:focus-visible {
+  outline: 3px solid var(--enlace);
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Botones: los usan tanto <button> como <Link> */
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid var(--borde-control);
+  border-radius: var(--radio);
+  background: var(--superficie);
+  color: var(--texto);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:hover:not(:disabled) {
+  border-color: var(--texto);
+}
+
+.boton.principal {
+  border-color: var(--amarillo);
+  background: var(--amarillo);
+  color: var(--sobre-amarillo);
+  font-weight: 600;
+}
+
+.boton.principal:hover:not(:disabled) {
+  border-color: var(--amarillo-fuerte);
+  background: var(--amarillo-fuerte);
+}
+
+.boton:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.encabezado {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.bloque {
+  padding: 20px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--superficie);
+}
+
+.suave {
+  color: var(--suave);
+}
+
+.actualizando {
+  opacity: 0.6;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .actualizando {
+    transition: opacity 0.15s 0.15s;
+  }
+}

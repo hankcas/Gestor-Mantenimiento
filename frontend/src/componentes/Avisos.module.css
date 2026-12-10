@@ -1,0 +1,29 @@
+.centrado {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+  padding: 64px 16px;
+  text-align: center;
+  color: var(--suave);
+}
+
+.aviso {
+  padding: 10px 14px;
+  border-radius: var(--radio);
+  font-weight: 500;
+  scroll-margin-top: 20px;
+}
+
+.aviso:focus {
+  outline: none;
+}
+
+.alerta {
+  color: var(--alerta);
+  background: var(--alerta-fondo);
+}
+
+.bien {
+  color: var(--bien);
+  background: var(--bien-fondo);
+}

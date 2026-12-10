@@ -1,0 +1,23 @@
+# Base de datos para desarrollo. Las credenciales son solo para uso local:
+# el puerto se publica únicamente en 127.0.0.1.
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: mantenimiento
+      POSTGRES_PASSWORD: mantenimiento
+      POSTGRES_DB: mantenimiento
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - datos-postgres:/var/lib/postgresql/data
+    healthcheck:
+      # Por TCP a propósito: en el primer arranque Postgres levanta un servidor
+      # temporal que solo atiende por socket y parecería listo antes de tiempo.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U mantenimiento -d mantenimiento"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  datos-postgres:

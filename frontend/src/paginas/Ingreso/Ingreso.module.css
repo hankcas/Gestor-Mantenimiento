@@ -1,0 +1,89 @@
+.pantalla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.presentacion {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px;
+  background: var(--grafito);
+  border-bottom: 10px solid var(--amarillo);
+  color: #fff;
+}
+
+.presentacion h1 {
+  max-width: 13em;
+  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  line-height: 1.05;
+}
+
+.ingreso {
+  display: grid;
+  align-content: center;
+  gap: 28px;
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.demo,
+.ingreso form {
+  display: grid;
+  gap: 14px;
+}
+
+.demo button {
+  padding: 14px 18px;
+  border: 1px solid var(--amarillo);
+  border-radius: var(--radio);
+  background: var(--amarillo);
+  color: var(--sobre-amarillo);
+  text-align: left;
+  cursor: pointer;
+}
+
+.demo button:hover:not(:disabled) {
+  background: var(--amarillo-fuerte);
+}
+
+.demo button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.demo strong {
+  display: block;
+  font-weight: 600;
+}
+
+.demo span {
+  font-size: 0.95rem;
+}
+
+.demo + form {
+  padding-top: 28px;
+  border-top: 1px solid var(--borde);
+}
+
+@media (max-width: 760px) {
+  .pantalla {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .presentacion {
+    gap: 20px;
+    padding: 24px;
+    border-bottom-width: 6px;
+  }
+
+  .ingreso {
+    align-content: start;
+    padding: 28px 24px 40px;
+  }
+}

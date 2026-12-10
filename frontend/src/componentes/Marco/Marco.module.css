@@ -1,0 +1,140 @@
+.marco {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.barra {
+  background: var(--grafito);
+  border-bottom: 1px solid #343d45;
+  color: #fff;
+}
+
+.barra :focus-visible {
+  outline-color: var(--amarillo);
+}
+
+.interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 32px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Barlow Condensed", Barlow, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.marca svg {
+  flex: none;
+  color: var(--amarillo);
+}
+
+.menu {
+  display: flex;
+  gap: 4px;
+}
+
+.menu a {
+  padding: 18px 12px 15px;
+  border-bottom: 3px solid transparent;
+  color: #c9d0d6;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.menu a:hover {
+  color: #fff;
+}
+
+.menu a[aria-current="page"] {
+  border-color: var(--amarillo);
+  color: #fff;
+}
+
+.persona {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-left: auto;
+  padding: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.persona span {
+  display: block;
+  font-size: 0.85rem;
+  color: #b3bcc4;
+}
+
+.persona button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid #6b7782;
+  border-radius: var(--radio);
+  background: none;
+  cursor: pointer;
+}
+
+.persona button:hover {
+  border-color: #fff;
+}
+
+.contenido {
+  flex: 1;
+  display: grid;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+.pie {
+  padding: 20px;
+  border-top: 1px solid var(--borde);
+  font-size: 0.9rem;
+  text-align: center;
+  color: var(--suave);
+}
+
+/* En el celular el menú baja a su propia fila */
+@media (max-width: 760px) {
+  .menu {
+    order: 1;
+    width: calc(100% + 24px);
+    margin: 0 -12px;
+  }
+
+  .menu a {
+    padding: 10px 12px 9px;
+  }
+
+  .contenido {
+    padding-top: 24px;
+  }
+}
+
+@media (max-width: 460px) {
+  .interior {
+    column-gap: 12px;
+  }
+
+  .marca {
+    max-width: 150px;
+    font-size: 1.15rem;
+  }
+}
