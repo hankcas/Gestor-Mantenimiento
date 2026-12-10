@@ -4,7 +4,7 @@ Aplicación para organizar el mantenimiento de una planta: máquinas, órdenes d
 
 Hecho con **React**, **Node.js con Express** y **PostgreSQL**.
 
-> Funciona completo en local y está preparado para publicarse en Vercel y Neon.
+**[Ver la demo](https://gestor-mantenimiento-industrial.vercel.app)**: entra con un clic como supervisor o técnico, sin registrarte. Los datos son ficticios y se reinician cada día.
 
 ## Qué se puede hacer
 
