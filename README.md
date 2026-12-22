@@ -168,3 +168,7 @@ frontend/
 [GitHub](https://github.com/hankcas)
 
 Desarrollado con apoyo de Claude (Anthropic) como asistente de programación.
+
+## Licencia
+
+[MIT](LICENSE)
