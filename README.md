@@ -1,5 +1,7 @@
 # Gestor de mantenimiento industrial
 
+[![CI](https://github.com/hankcas/Gestor-Mantenimiento/actions/workflows/ci.yml/badge.svg)](https://github.com/hankcas/Gestor-Mantenimiento/actions/workflows/ci.yml)
+
 Aplicación para organizar el mantenimiento de una planta: máquinas, órdenes de trabajo, atrasos y fallas, con acceso para supervisor y técnico.
 
 Hecho con **React**, **Node.js con Express** y **PostgreSQL**.
